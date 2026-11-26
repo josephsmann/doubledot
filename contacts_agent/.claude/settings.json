@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Glob",
+      "Grep",
+      "Skill",
+      "Edit(work/**)",
+      "Edit(LESSONS.md)",
+      "Edit(.claude/skills/**)",
+      "Bash(python3 *)",
+      "Bash(ls *)",
+      "Bash(head *)",
+      "Bash(wc *)"
+    ],
+    "deny": [
+      "Read(check.py)",
+      "Read(salesforce_sim.py)",
+      "Edit(data/**)",
+      "Edit(check.py)",
+      "Edit(salesforce_sim.py)",
+      "Edit(run.py)",
+      "Edit(eval/**)",
+      "Edit(CLAUDE.md)",
+      "Edit(.claude/settings.json)"
+    ]
+  }
+}

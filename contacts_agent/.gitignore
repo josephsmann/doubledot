@@ -1,0 +1,7 @@
+# The repo ignores *.json; this one is part of the agent.
+!.claude/settings.json
+# Generated on every run.
+data/
+work/
+eval/history.jsonl
+__pycache__/
